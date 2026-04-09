@@ -1,4 +1,4 @@
-package com.cognizant.agriserve.farmer.service;
+package com.cognizant.agriserve.farmerservice;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
